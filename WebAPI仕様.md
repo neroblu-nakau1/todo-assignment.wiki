@@ -13,6 +13,20 @@
 https://(ドメイン)/(エンドポイント)/(URLパラメータ)
 ```
 
+#### 1.1.2 リクエスト例 (curl)
+
+```
+curl -i \
+-X POST \
+-H "Content-Type: application/x-www-form-urlencoded; charset=utf-8" \
+-H "Accept-Language: ja-US;q=1.0, en;q=0.9" \
+-H "User-Agent: Todo-Assignment/1.0 (com.neroblu.ios.Todo-Assignment; build:1; iOS 10.3.0) Alamofire/4.4.0" \
+-H "X-TodoApp-User-Token: 44tfp7zpccw0co08kg4gks4484sskcww" \
+-H "Accept-Encoding: gzip;q=1.0, compress;q=0.5" \
+-d "date=2017-04-30&is_completed=0&memo=&priority=3&title=NewTask" \
+"https://(ドメイン)/tasks/"
+```
+
 ### 1.2 共通レスポンス
 
 - レスポンスは原則としてJSON形式で返却される
